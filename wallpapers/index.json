@@ -623,6 +623,40 @@
    }
   },
   {
+   "id": "jet-formation",
+   "nameEn": "Display team at sunset",
+   "nameAr": "فريق استعراض جوي عند الغروب",
+   "group": "aviation",
+   "tone": "dark",
+   "live": "none",
+   "thumb": "pack-jet-formation.thumb.jpg",
+   "centre": {
+    "file": "pack-jet-formation-centre.jpg",
+    "sha256": "fd3c367ab64ba753a194bfed339f30e857105cde44673d65f31ebfdbe0d210b5",
+    "width": 2560,
+    "height": 1440
+   },
+   "strip": {
+    "file": "pack-jet-formation-strip.jpg",
+    "sha256": "547b483e7be59526a02b0d9e24ce3b66d36ce549c769a0e96ef311e9fb5bc336",
+    "width": 4032,
+    "height": 284,
+    "native": true
+   },
+   "roof": {
+    "file": "pack-jet-formation-roof.jpg",
+    "sha256": "4e08ec1800697e6e26f4db4aeb7949bbd8b1beb1417407af27367d285ba3973f",
+    "width": 2880,
+    "height": 1620
+   },
+   "climate": {
+    "file": "pack-jet-formation-climate.jpg",
+    "sha256": "f68f44fcdab429464e02fe7eac67f45a4fee9459e5fe5758bff4e929c7d6db84",
+    "width": 1920,
+    "height": 480
+   }
+  },
+  {
    "id": "dhow-sunset",
    "nameEn": "Sunset dhow",
    "nameAr": "محمل الغروب",
