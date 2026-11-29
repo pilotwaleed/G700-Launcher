@@ -1,15 +1,15 @@
 {
-  "version": "0.7.22",
-  "versionCode": 62,
-  "file": "WaleedAlAnsariLauncher-0.7.22.apk",
-  "size": 56403843,
-  "sha256": "c8eacff54b944dc6106c829ec5b48a4077808017578214b5f69d6a6d8594130e",
-  "url": "https://github.com/pilotwaleed/G700-Launcher/releases/download/v0.7.22/WaleedAlAnsariLauncher-0.7.22.apk",
+  "version": "0.7.23",
+  "versionCode": 63,
+  "file": "WaleedAlAnsariLauncher-0.7.23.apk",
+  "size": 56519363,
+  "sha256": "4bbb818a68dd9a47ddd0e2905d9d4d6b04cd5a43ebbfdcb3181177fb9c0d3d49",
+  "url": "https://github.com/pilotwaleed/G700-Launcher/releases/download/v0.7.23/WaleedAlAnsariLauncher-0.7.23.apk",
   "previous": {
-    "version": "0.7.21",
-    "versionCode": 61,
-    "url": "https://github.com/pilotwaleed/G700-Launcher/releases/download/v0.7.21/WaleedAlAnsariLauncher-0.7.21.apk",
-    "sha256": "6136060bb6b34e5f969d636d8d16e687ec92297b4659499a6e3aaec3e8c477f6"
+    "version": "0.7.22",
+    "versionCode": 62,
+    "url": "https://github.com/pilotwaleed/G700-Launcher/releases/download/v0.7.22/WaleedAlAnsariLauncher-0.7.22.apk",
+    "sha256": "c8eacff54b944dc6106c829ec5b48a4077808017578214b5f69d6a6d8594130e"
   },
-  "date": "2026-11-28"
+  "date": "2026-11-29"
 }
